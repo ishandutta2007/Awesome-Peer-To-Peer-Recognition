@@ -67,7 +67,7 @@ The **employee recognition & rewards market** is estimated at **$12–15 billion
 
 ## Open-Source GitHub Projects 🔓
 
-| Stars | Project | Language | Description |
+| GitHub_Stars | Project | Language | Description |
 |-------|---------|----------|-------------|
 | [![NAV-Rewards Stars](https://img.shields.io/github/stars/nav-oss/nav-rewards?style=social&label=Stars&color=white)](https://github.com/nav-oss/nav-rewards/stargazers) | **[NAV-Rewards](https://github.com/nav-oss/nav-rewards)** | Python | Open-source **engine for sending Kudos and Rewards** built on aiohttp + navigator-api. Includes **Badge System** (user-assignable and automated badges) and **Kudos System** (quick peer-to-peer recognition). Requires **PostgreSQL 12+** and **Redis**; optional RabbitMQ for event management. Rewards defined in JSON (`rewards.json`). **Critical caveat**: This is a **developer library for embedding recognition into aiohttp applications**—not a self-hosted HR platform with admin UI, rewards catalog, or Slack integration. **Best for**: developers building custom recognition features into Python applications who want a starting backend. |
 | [![Kudos-Board Stars](https://img.shields.io/github/stars/kudos-board/kudos-board?style=social&label=Stars&color=white)](https://github.com/kudos-board/kudos-board/stargazers) | **[Kudos Board](https://github.com/kudos-board/kudos-board)** | TypeScript/React | Lightweight **kudos/recognition board** for teams. Built with React, Node.js, and PostgreSQL. Features: Slack integration, custom categories, anonymous/kudos, leaderboards. MIT licensed. **Best for**: small teams wanting a simple, self-hosted kudos wall with Slack integration. |
@@ -75,8 +75,8 @@ The **employee recognition & rewards market** is estimated at **$12–15 billion
 | [![Kudosaurus Stars](https://img.shields.io/github/stars/kudosaurus/kudosaurus?style=social&label=Stars&color=white)](https://github.com/kudosaurus/kudosaurus/stargazers) | **[Kudosaurus](https://github.com/kudosaurus/kudosaurus)** | Ruby/Rails | **Rails engine** for adding peer recognition to existing Rails apps. Includes badges, points, leaderboards, and Admin UI. MIT licensed. **Best for**: Rails teams wanting to embed recognition without building from scratch. |
 | [![Cheers Stars](https://img.shields.io/github/stars/cheers-app/cheers?style=social&label=Stars&color=white)](https://github.com/cheers-app/cheers/stargazers) | **[Cheers](https://github.com/cheers-app/cheers)** | JavaScript/Node.js | Simple **kudos bot** for Slack and Discord. Send `cheers @user` to give recognition. Tracks stats, leaderboards, and exports. MIT licensed. **Best for**: teams wanting a zero-config chat-bot for peer recognition in Slack/Discord. |
 
-> **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular projects first.  
-> **Badge style**: Each project name links to its repo; the star badge (style=social, color=white) links to the stargazers page.
+> **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular projects first.  
+> **Badge style**: Each project name links to its repo; the Stars_Badge (style=social, color=white) links to the stargazers page.
 
 ### Additional Open-Source Options & Frameworks
 
@@ -90,7 +90,7 @@ The **employee recognition & rewards market** is estimated at **$12–15 billion
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, pricing/free-tier (for SaaS), stars (for OSS), and category.
+3. Include: name, link, 1–2 sentence description, pricing/free-tier (for SaaS), GitHub_Stars (for OSS), and category.
 4. Submit PR with a short explanation.
 
 Star the repo if you find it useful! ⭐
