@@ -191,7 +191,7 @@
         fill="url(#subtitleGradient)"
         letter-spacing="0.3px"
         mask="url(#titleMask)">
-    Curated SaaS Platforms & Open-Source Tools for Employee Kudos, Values-Based Recognition & Reward Engines
+    Curated SaaS Platforms &amp; Open-Source Tools for Employee Kudos, Values-Based Recognition &amp; Reward Engines
   </text>
   
   <!-- Decorative dots -->
